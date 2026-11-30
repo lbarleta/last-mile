@@ -1,8 +1,12 @@
 # Last Mile
 
-Hourly [GBFS](https://github.com/MobilityData/gbfs) collection into a Parquet
-warehouse, with a Streamlit dashboard over it. Point it at any system's
-`gbfs.json`, on spec 3.0 or 2.3.
+Last Mile trackes GBFS feeds, keeping a running record of shared bikes and scooters 
+in a city. These services often handle the "last mile" of a trip, like getting from
+a bus stop to home or work. Most operators publish a live public feed showing where 
+their bikes and scooters are right now, but historical data depends on the provider. 
+Last Mile saves a snapshot of the live feed every hour, so you can look back and see 
+where vehicles were available, where they ran out, and how that changes over time. It
+also includes a dashboard that helps to monitor system health.
 
 [![Python Version](https://img.shields.io/badge/python-3.11+-blue.svg)](https://python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
